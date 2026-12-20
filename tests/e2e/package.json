@@ -1,0 +1,7 @@
+{
+  "name": "medical-lab-assistant-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node frontend.e2e.mjs" },
+  "devDependencies": { "jsdom": "^24.0.0" }
+}
